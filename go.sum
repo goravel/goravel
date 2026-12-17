@@ -152,8 +152,8 @@ github.com/gookit/color v1.4.2/go.mod h1:fqRyamkC1W8uxl+lxCQxOT09l/vYfZ+QeiX3rKQ
 github.com/gookit/color v1.5.0/go.mod h1:43aQb+Zerm/BWh2GnrgOQm7ffz7tvQXEKV6BFMl7wAo=
 github.com/gookit/color v1.6.0 h1:JjJXBTk1ETNyqyilJhkTXJYYigHG24TM9Xa2M1xAhRA=
 github.com/gookit/color v1.6.0/go.mod h1:9ACFc7/1IpHGBW8RwuDm/0YEnhg3dwwXpoMsmtyHfjs=
-github.com/goravel/framework v1.18.1 h1:xNNDPI1FAdPdOeLDaiezfHTMnM8HuJFbB1V9LbIyQ8g=
-github.com/goravel/framework v1.18.1/go.mod h1:P0ja6/lxzU1mPKu+xyNVuTvzWyBWr29dY/xaVkKKpEo=
+github.com/goravel/framework v1.18.2 h1:Db4PUak0tIrfuXatw/KtkeF9+YTgeSJrpFdYgVRmxqk=
+github.com/goravel/framework v1.18.2/go.mod h1:P0ja6/lxzU1mPKu+xyNVuTvzWyBWr29dY/xaVkKKpEo=
 github.com/goravel/gin v1.18.1 h1:791qqVKiReEcESWSbtwA9qKHBO/YW8chWKquBO6x7Wc=
 github.com/goravel/gin v1.18.1/go.mod h1:JuSHV5LNsaRPQbDmEvHlh4YRd6y9y/KAfmHyHiMsSmA=
 github.com/goravel/openai v1.18.0 h1:bldJDwIONxzKUJnbWbVCvIalvcrAMF3DJdSzCI8AzIE=

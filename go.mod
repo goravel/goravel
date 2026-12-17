@@ -3,7 +3,7 @@ module goravel
 go 1.25.0
 
 require (
-	github.com/goravel/framework v1.18.1
+	github.com/goravel/framework v1.18.2
 	github.com/goravel/gin v1.18.1
 	github.com/goravel/openai v1.18.0
 	github.com/goravel/postgres v1.18.0
