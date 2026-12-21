@@ -13,9 +13,9 @@ func init() {
 		// Default Session Driver
 		//
 		// This option controls the default session "driver" that will be used on
-		// requests. By default, we will use the lightweight file session driver, but you
-		// may specify any of the other wonderful drivers provided here.
-		"default": "file",
+		// requests. You may specify any of the drivers provided in the drivers
+		// configuration below.
+		"default": config.Env("SESSION_DRIVER", "file"),
 
 		// Session drivers
 		// Available Drivers: "file", "custom"
