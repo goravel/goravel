@@ -9,6 +9,7 @@ import (
 func init() {
 	config := facades.Config()
 	config.Add("http", map[string]any{
+		// HTTP Driver
 		"default": "gin",
 		// HTTP Drivers
 		"drivers": map[string]any{
